@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GALAXYATLAS: Cartographers of the Verge</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand">
+      <div class="brand-title">GALAXYATLAS</div>
+      <div class="brand-sub">Cartographers of the Verge · Meridian-9</div>
+    </div>
+    <div class="meters">
+      <div class="meter"><label>FUEL</label><div class="bar"><i id="fuel-bar"></i></div><b id="fuel-num">100</b></div>
+      <div class="meter"><label>HULL</label><div class="bar hull"><i id="hull-bar"></i></div><b id="hull-num">100</b></div>
+      <div class="meter o2" id="o2-meter"><label>OXYGEN</label><div class="bar o2bar"><i id="o2-bar"></i></div><b id="o2-num">100</b></div>
+    </div>
+    <div class="stats">
+      <div><label>DATA</label><b id="stat-data">0</b></div>
+      <div><label>RELICS</label><b id="stat-relics">0/5</b></div>
+      <div><label>SOLS LEFT</label><b id="stat-sols">40</b></div>
+      <div><label>ATLAS POINTS</label><b id="stat-points">0</b></div>
+      <div><label>CHAIN</label><b id="stat-chain">×1</b></div>
+    </div>
+  </header>
+  <div id="banner" class="hidden"><div id="banner-title"></div><div id="banner-sub"></div></div>
+  <main id="stage">
+    <section id="view-wrap">
+      <canvas id="view" width="940" height="590"></canvas>
+      <div id="mode-tag">GALAXY MAP</div>
+      <div id="ribbon" class="hidden">RELIC SIGNAL</div>
+      <div id="overlay"></div>
+    </section>
+    <aside id="side">
+      <div class="panel" id="card-panel">
+        <h2 id="card-title">Survey</h2>
+        <div id="card-body"></div>
+        <div id="card-actions"></div>
+      </div>
+      <div class="panel" id="log-panel">
+        <h2>Discovery Log</h2>
+        <div id="log-list"></div>
+      </div>
+      <div class="panel help">
+        <h2>Controls</h2>
+        <p id="help-text"></p>
+      </div>
+    </aside>
+  </main>
+  <footer id="counts"></footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
